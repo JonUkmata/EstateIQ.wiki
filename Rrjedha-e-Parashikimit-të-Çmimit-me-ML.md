@@ -1,4 +1,10 @@
-<img width="7040" height="4095" alt="Untitled diagram-2026-05-26-115115" src="https://github.com/user-attachments/assets/56d69289-0f4c-495a-9279-7c3093101172" />
+## Rrjedha e Parashikimit të Çmimit me ML
+
+<p align="center">
+  <img src="ml.png" width="850">
+</p>
+
+Ky diagram paraqet rrjedhën se si agjenti vendos të dhënat e pronës në frontend, frontend-i dërgon kërkesën te backend-i, backend-i i validon dhe i transformon të dhënat, pastaj i dërgon te ML Service për parashikim. ML Service kthen çmimin e parashikuar te backend-i, backend-i ia kthen frontend-it si `suggestedPrice`, `formattedPrice` dhe `mlWarnings`, dhe në fund agjenti e sheh çmimin e parashikuar në UI.
 
 
 Ky diagram paraqet rrjedhën e gjenerimit të çmimit të parashikuar për një pronë në EstateIQ.
