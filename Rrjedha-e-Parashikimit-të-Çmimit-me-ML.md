@@ -2,9 +2,6 @@
   <img src="https://raw.githubusercontent.com/JonUkmata/EstateIQ/dev/docs/images/ml.png" width="850">
 </p>
 
-Ky diagram paraqet rrjedhën se si agjenti vendos të dhënat e pronës në frontend, frontend-i dërgon kërkesën te backend-i, backend-i i validon dhe i transformon të dhënat, pastaj i dërgon te ML Service për parashikim. ML Service kthen çmimin e parashikuar te backend-i, backend-i ia kthen frontend-it si `suggestedPrice`, `formattedPrice` dhe `mlWarnings`, dhe në fund agjenti e sheh çmimin e parashikuar në UI.
-
-
 Ky diagram paraqet rrjedhën e gjenerimit të çmimit të parashikuar për një pronë në EstateIQ.
 
 Procesi fillon kur agjenti plotëson të dhënat e pronës në frontend, si sipërfaqja, numri i dhomave, banjot, katet, viti i ndërtimit, koordinatat dhe zip code. Pas klikimit për gjenerim çmimi, frontend-i dërgon një kërkesë POST te endpoint-i i backend-it /api/properties/generate-price.
